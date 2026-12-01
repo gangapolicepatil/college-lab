@@ -1,2 +1,1 @@
-Git Lab Project
-Updated remotely by ganga
+# College Lab Project
